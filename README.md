@@ -2,7 +2,7 @@
 
 Google Business Profile API example code from the Listings API video "Google Business Profile API at scale". It sends one create request per location, saves a result for every store, then checks each listing's status before anyone calls it live.
 
-- **Video:** https://www.youtube.com/watch?v=PENDING_YOUTUBE_ID
+- **Video:** https://www.youtube.com/watch?v=4PQlGY8MU2o
 - **Write-up:** https://www.listingsapi.com/blog/google-business-profile-api-at-scale
 - **API reference:** [Create a GMB listing for a location](https://listingsapi.com/docs/api/connected-accounts-create-gmb-listing) · [Get premium listings for a location](https://listingsapi.com/docs/api/listings-premium-list)
 
